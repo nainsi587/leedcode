@@ -9,7 +9,7 @@
  * }
  */
 class Solution {
-    public ListNode reverseKGroup(ListNode head, int k) {
+    public ListNode reverseKGroup(ListNode head, int k){
         ListNode temp=head;
         for(int i=0;i<k;i++){
             if(temp==null){
@@ -17,17 +17,18 @@ class Solution {
             }
             temp=temp.next;
         }
-        
-            ListNode prev=null;
-            ListNode curr=head;
-            ListNode next;
-            for(int i=0;i<k;i++){
-                next=curr.next;
-                curr.next=prev;
-                prev=curr;
-                curr=next;
+        ListNode prev=null;
+        ListNode curr=head;
+        ListNode next;
+        for(int i=0;i<k;i++){
+            next=curr.next;
+            curr.next=prev;
+            prev=curr;
+            curr=next;
         }
         head.next=reverseKGroup(curr,k);
         return prev;
     }
+
 }
+                    
