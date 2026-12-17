@@ -172,6 +172,7 @@ DSA question
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/nainsi587/leedcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/nainsi587/leedcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/nainsi587/leedcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/nainsi587/leedcode/tree/master/0067-add-binary) |
@@ -190,6 +191,7 @@ DSA question
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/nainsi587/leedcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/nainsi587/leedcode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/nainsi587/leedcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/nainsi587/leedcode/tree/master/0025-reverse-nodes-in-k-group) |
@@ -214,6 +216,7 @@ DSA question
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/nainsi587/leedcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nainsi587/leedcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/nainsi587/leedcode/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/nainsi587/leedcode/tree/master/0023-merge-k-sorted-lists) |
