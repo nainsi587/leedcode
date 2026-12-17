@@ -10,36 +10,38 @@
  */
 class Solution {
     public void reorderList(ListNode head) {
+       ListNode slow=head;
+       ListNode fast=head;
+       while(fast!=null && fast.next!=null){
+        slow=slow.next;
+        fast=fast.next.next;
+       }
+       ListNode mid=slow;
+       ListNode curr=mid.next;
+       mid.next=null;
+       ListNode prev=null;
+       ListNode next;
+       while(curr!=null){
+        next=curr.next;
+        curr.next=prev;
+        prev=curr;
+        curr=next;
+
+       }
+       ListNode lh=head;
+       ListNode rh=prev;
+       ListNode nl;
+       ListNode nr;
+       while(lh!=null && rh!=null){
+        nl=lh.next;
+        lh.next=rh;
+        nr=rh.next;
+        rh.next=nl;
+        lh=nl;
+        rh=nr;
+       }
        
-        ListNode slow=head;
-        ListNode fast=head;
-        while(fast!=null && fast.next!=null){
-            slow=slow.next;
-            fast=fast.next.next;
-        }
-        ListNode prev=null;
-        ListNode curr=slow.next;
-        slow.next=null;
-        
-        ListNode next;
-        while(curr!=null){
-            next=curr.next;
-            curr.next=prev;
-            prev=curr;
-            curr=next;
-        }
-        ListNode lefthead=head;
-        ListNode righthead=prev;
-        ListNode nextleft;
-        ListNode nextright;
-        while(lefthead!=null && righthead!=null){
-            nextleft=lefthead.next;
-            lefthead.next=righthead;
-            nextright=righthead.next;
-            righthead.next=nextleft;
-            lefthead=nextleft;
-            righthead=nextright;
-        }
+    
         
     }
 }
