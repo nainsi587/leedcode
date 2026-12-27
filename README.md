@@ -324,6 +324,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -394,6 +395,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
 |  |
 | ------- |
@@ -407,6 +409,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
+| [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Breadth-First Search
 |  |
 | ------- |
