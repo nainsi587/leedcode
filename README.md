@@ -318,6 +318,7 @@ DSA question
 | [0104-maximum-depth-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nainsi587/leedcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
@@ -388,6 +389,7 @@ DSA question
 | [0104-maximum-depth-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
@@ -400,6 +402,7 @@ DSA question
 | [0104-maximum-depth-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nainsi587/leedcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
@@ -409,6 +412,7 @@ DSA question
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/nainsi587/leedcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 ## DP on Trees
 |  |
