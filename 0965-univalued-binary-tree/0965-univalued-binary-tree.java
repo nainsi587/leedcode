@@ -19,17 +19,21 @@ class Solution {
             return true;
         }
     
-        boolean left=isUnivalTree(root.left);
-        boolean right=isUnivalTree(root.right);
-        if(!left || !right){
+       Queue<TreeNode>q=new LinkedList<>();
+       q.add(root);
+       int value=root.val;
+       while(!q.isEmpty()){
+        TreeNode curr=q.remove();
+        if(curr.val!=value){
             return false;
         }
-        if(root.left!=null && root.left.val!=root.val){
-            return false;
+        if(curr.left!=null){
+            q.add(curr.left);
         }
-        if(root.right!=null && root.right.val!=root.val){
-            return false;
+        if(curr.right!=null){
+            q.add(curr.right);
         }
-        return true;
+       }
+       return true;
     }
 }
