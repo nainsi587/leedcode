@@ -19,9 +19,9 @@ class Solution {
         String subtree=preorder(subRoot);
         return fulltree.contains(subtree);
     }
-    public String preorder(TreeNode node){
+    public static String preorder(TreeNode node){
         if(node==null){
-            return null;
+           return null;
         }
         StringBuilder sb=new StringBuilder("^");
         sb.append(node.val);
@@ -29,5 +29,4 @@ class Solution {
         sb.append(preorder(node.right));
         return sb.toString();
     }
-    
 }
