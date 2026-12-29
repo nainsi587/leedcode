@@ -14,14 +14,14 @@
  * }
  */
 class Solution {
-    static int maxsum=Integer.MIN_VALUE;
+    int maxsum=Integer.MIN_VALUE;
     public int maxPathSum(TreeNode root) {
-        maxsum=Integer.MIN_VALUE;
+       // maxsum=Integer.MIN_VALUE;
         sum(root);
         return maxsum;
         
     }
-    public static int sum(TreeNode root){
+    public  int sum(TreeNode root){
         if(root==null ){
             return 0;
         }
