@@ -323,6 +323,7 @@ DSA question
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nainsi587/leedcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Doubly-Linked List
@@ -394,6 +395,7 @@ DSA question
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
@@ -408,6 +410,7 @@ DSA question
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Breadth-First Search
@@ -416,6 +419,7 @@ DSA question
 | [0102-binary-tree-level-order-traversal](https://github.com/nainsi587/leedcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 ## DP on Trees
 |  |
