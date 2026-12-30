@@ -15,7 +15,12 @@
  */
 class Solution {
     public boolean isBalanced(TreeNode root) {
-        return height(root)!=-1;
+        if( height(root)!=-1){
+            return true;
+        }else{
+            return false;
+        }
+
 
     }
     public int height(TreeNode root){
