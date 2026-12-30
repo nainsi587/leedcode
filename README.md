@@ -331,6 +331,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/nainsi587/leedcode/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -409,6 +410,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/nainsi587/leedcode/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -430,6 +432,7 @@ DSA question
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/nainsi587/leedcode/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0965-univalued-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/nainsi587/leedcode/tree/master/1325-delete-leaves-with-a-given-value) |
