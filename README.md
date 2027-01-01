@@ -142,6 +142,7 @@ DSA question
 | [0125-valid-palindrome](https://github.com/nainsi587/leedcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/nainsi587/leedcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/nainsi587/leedcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/nainsi587/leedcode/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/nainsi587/leedcode/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/nainsi587/leedcode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/nainsi587/leedcode/tree/master/0412-fizz-buzz) |
@@ -327,6 +328,7 @@ DSA question
 | [0199-binary-tree-right-side-view](https://github.com/nainsi587/leedcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nainsi587/leedcode/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nainsi587/leedcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
@@ -407,6 +409,7 @@ DSA question
 | [0199-binary-tree-right-side-view](https://github.com/nainsi587/leedcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nainsi587/leedcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
@@ -430,6 +433,7 @@ DSA question
 | [0199-binary-tree-right-side-view](https://github.com/nainsi587/leedcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/nainsi587/leedcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nainsi587/leedcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nainsi587/leedcode/tree/master/0662-maximum-width-of-binary-tree) |
@@ -471,4 +475,8 @@ DSA question
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/nainsi587/leedcode/tree/master/0700-search-in-a-binary-search-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/nainsi587/leedcode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
